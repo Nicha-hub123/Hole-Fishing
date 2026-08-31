@@ -87,8 +87,8 @@ local function startReliableFishing()
                 task.wait(1.2)
             else
                 Rayfield:Notify({
-                   Title = "Warning",
-                   Content = "กรุณากดถือเบ็ดตกปลาก่อนเปิดใช้งานครับ",
+                   Title = "⚠️Warning⚠️",
+                   Content = "กรุณากดถือเบ็ดตกปลาก่อนเปิดใช้งาน !!!",
                    Duration = 2,
                 })
                 task.wait(3)
